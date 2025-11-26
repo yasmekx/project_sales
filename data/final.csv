@@ -1,0 +1,13 @@
+Month,product a,product b,product c,product d,total_sales,mean_sales,month_over_month_growth,Quarter,Max_Selling_product,Min_Selling_productclear
+Jan,101,77,46,35,259,64.75,,Q1,product a,product d
+Feb,100,44,13,25,182,45.5,-29.73,Q1,product a,product c
+Mar,87,58,40,13,198,49.5,8.79,Q1,product a,product d
+Apr,72,51,53,45,221,55.25,11.62,Q2,product a,product d
+May,86,57,34,30,207,51.75,-6.33,Q2,product a,product d
+Jun,83,78,33,20,214,53.5,3.38,Q2,product a,product d
+Jul,96,74,53,42,265,66.25,23.83,Q3,product a,product d
+Aug,94,57,38,20,209,52.25,-21.13,Q3,product a,product d
+Sep,73,75,48,48,244,61.0,16.75,Q3,product b,product c
+Oct,63,38,10,44,155,38.75,-36.48,Q4,product a,product c
+Nov,96,59,19,31,205,51.25,32.26,Q4,product a,product c
+Dec,53,35,40,21,149,37.25,-27.32,Q4,product a,product d

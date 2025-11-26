@@ -1,0 +1,36 @@
+final dataset 
+Month,product a,product b,product c,product d,total_sales,mean_sales,month_over_month_growth,Quarter,Max_Selling_product,Min_Selling_productclear
+Jan,69,72,28,30,199,49.75,,Q1,product b,product c
+Feb,80,62,11,17,170,42.5,-14.57,Q1,product a,product c
+Mar,86,39,26,36,187,46.75,10.0,Q1,product a,product c
+Apr,56,60,52,16,184,46.0,-1.6,Q2,product b,product d
+May,54,77,20,47,198,49.5,7.61,Q2,product b,product c
+Jun,83,77,29,26,215,53.75,8.59,Q2,product a,product d
+Jul,86,77,18,28,209,52.25,-2.79,Q3,product a,product c
+Aug,56,57,19,32,164,41.0,-21.53,Q3,product b,product c
+Sep,77,33,25,33,168,42.0,2.44,Q3,product a,product c
+Oct,97,45,50,42,234,58.5,39.29,Q4,product a,product d
+Nov,86,77,13,37,213,53.25,-8.97,Q4,product a,product c
+Dec,68,66,44,23,201,50.25,-5.63,Q4,product a,product d
+
+
+==================================================
+
+avrg sales per quarter
+Quarter,product a,product b,product c,product d,total_sales
+Q1,78.33,57.67,21.67,27.67,185.33
+Q2,64.33,71.33,33.67,29.67,199.0
+Q3,73.0,55.67,20.67,31.0,180.33
+Q4,83.67,62.67,35.67,34.0,216.0
+
+
+total sales of each product per quarter
+Quarter,product a,product b,product c,product d
+Q1,235,173,65,83
+Q2,193,214,101,89
+Q3,219,167,62,93
+Q4,251,188,107,102
+
+
+==================================================
+
